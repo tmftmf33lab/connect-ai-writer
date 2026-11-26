@@ -1,3 +1,6 @@
+https://wonseokjung.github.io/connect-ai-writer/textbook/
+
+
 <p align="center"><img src="docs/brand/banner.jpg" width="100%" alt="connect-ai-writer by AI Mentor Jay, CONNECT AI LAB"></p>
 
 <p align="center">
